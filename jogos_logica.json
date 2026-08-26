@@ -1,0 +1,114 @@
+[
+    {
+        "id": "cafe_da_tarde",
+        "title": "Café da Tarde",
+        "description": "Descubra qual café cada cliente escolheu e quanto cada um gastou.",
+        "categories": [
+            {
+                "name": "Cliente",
+                "items": [
+                    "Arnaldo",
+                    "Everson",
+                    "Lucas",
+                    "Ronaldo"
+                ]
+            },
+            {
+                "name": "Preço",
+                "items": [
+                    "R$ 10",
+                    "R$ 15",
+                    "R$ 20",
+                    "R$ 25"
+                ]
+            },
+            {
+                "name": "Café",
+                "items": [
+                    "Cappuccino",
+                    "Espresso",
+                    "Latte",
+                    "Mocha"
+                ]
+            }
+        ],
+        "clues": [
+            "O cliente que gastou R$ 15 comprou um espresso ou é o Arnaldo.",
+            "Everson gosta de mocha ou de espresso.",
+            "Lucas gastou mais do que o cliente que comprou um espresso.",
+            "O cliente que gastou R$ 20 comprou um cappuccino.",
+            "O cliente que comprou um espresso gastou R$ 10.",
+            "Lucas, quem comprou um mocha e quem gastou R$ 20 são clientes diferentes."
+        ]
+    },
+    {
+        "id": "game_2",
+        "title": "Novo Jogo",
+        "description": "Descrição do jogo. Edite as categorias (elas precisam ter o mesmo número de itens) e as dicas abaixo.",
+        "categories": [
+            {
+                "name": "Categoria 1",
+                "items": [
+                    "A",
+                    "B",
+                    "C"
+                ]
+            },
+            {
+                "name": "Categoria 2",
+                "items": [
+                    "1",
+                    "2",
+                    "3"
+                ]
+            },
+            {
+                "name": "Categoria 3",
+                "items": [
+                    "X",
+                    "Y",
+                    "Z"
+                ]
+            }
+        ],
+        "clues": [
+            "A é 1.",
+            "B não é X."
+        ]
+    },
+    {
+        "id": "game_3",
+        "title": "Novo Jogo",
+        "description": "Descrição do jogo. Edite as categorias (elas precisam ter o mesmo número de itens) e as dicas abaixo.",
+        "categories": [
+            {
+                "name": "Categoria 1",
+                "items": [
+                    "A",
+                    "B",
+                    "C"
+                ]
+            },
+            {
+                "name": "Categoria 2",
+                "items": [
+                    "1",
+                    "2",
+                    "3"
+                ]
+            },
+            {
+                "name": "Categoria 3",
+                "items": [
+                    "X",
+                    "Y",
+                    "Z"
+                ]
+            }
+        ],
+        "clues": [
+            "A é 1.",
+            "B não é X."
+        ]
+    }
+]
